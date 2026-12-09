@@ -1,0 +1,115 @@
+USE Project;
+
+SET GLOBAL local_infile = 1;
+
+# Load albums.csv
+LOAD DATA LOCAL INFILE '../albums.csv'
+INTO TABLE Albums
+FIELDS TERMINATED BY ','
+OPTIONALLY ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+IGNORE 1 ROWS
+(AlbumID, Title, ArtistID);
+
+select * from albums;
+
+# Load artists.csv
+LOAD DATA LOCAL INFILE '../artists.csv'
+INTO TABLE Artists
+FIELDS TERMINATED BY ','
+OPTIONALLY ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+IGNORE 1 ROWS
+(ArtistID, Name);
+
+SELECT * FROM artists;
+
+# Load customers.csv
+LOAD DATA LOCAL INFILE '../customers.csv'
+INTO TABLE Customers
+FIELDS TERMINATED BY ','
+OPTIONALLY ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+IGNORE 1 ROWS;
+
+SELECT * FROM Customers;
+
+# Load employees.csv
+LOAD DATA LOCAL INFILE '../employees.csv'
+INTO TABLE Employee
+FIELDS TERMINATED BY ','
+OPTIONALLY ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+IGNORE 1 ROWS;
+
+SELECT * FROM Employee;
+
+# Load genres.csv
+LOAD DATA LOCAL INFILE '../genres.csv'
+INTO TABLE Genres
+FIELDS TERMINATED BY ','
+OPTIONALLY ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+IGNORE 1 ROWS;
+
+SELECT * FROM Genres;
+
+# Load invoice_items.csv
+LOAD DATA LOCAL INFILE '../invoice_items.csv'
+INTO TABLE Invoice_Items
+FIELDS TERMINATED BY ','
+OPTIONALLY ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+IGNORE 1 ROWS;
+
+SELECT * FROM Invoice_Items;
+
+# Load invoices.csv
+LOAD DATA LOCAL INFILE '../invoices.csv'
+INTO TABLE Invoices
+FIELDS TERMINATED BY ','
+OPTIONALLY ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+IGNORE 1 ROWS;
+
+SELECT * FROM Invoices;
+
+# Load media_types.csv
+LOAD DATA LOCAL INFILE '../media_types.csv'
+INTO TABLE Media_Types
+FIELDS TERMINATED BY ','
+OPTIONALLY ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+IGNORE 1 ROWS;
+
+SELECT * FROM Media_Types;
+
+# Load playlist_track.csv
+LOAD DATA LOCAL INFILE '../playlist_track.csv'
+INTO TABLE Playlist_Track
+FIELDS TERMINATED BY ','
+OPTIONALLY ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+IGNORE 1 ROWS;
+
+SELECT * FROM Playlist_Track;
+
+# Load playlists.csv
+LOAD DATA LOCAL INFILE '../playlists.csv'
+INTO TABLE Playlists
+FIELDS TERMINATED BY ','
+OPTIONALLY ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+IGNORE 1 ROWS;
+
+SELECT * FROM Playlists;
+
+# Load tracks.csv
+LOAD DATA LOCAL INFILE '../tracks.csv'
+INTO TABLE Tracks
+FIELDS TERMINATED BY ','
+OPTIONALLY ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+IGNORE 1 ROWS;
+
+SELECT * FROM Tracks;
